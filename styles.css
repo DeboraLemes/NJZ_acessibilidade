@@ -1,0 +1,77 @@
+/* Reset e estrutura */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+header, nav, main, footer {
+  padding: 1em;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+nav a {
+  color: #ffffff;
+  margin-right: 1em;
+  text-decoration: none;
+}
+
+nav a:focus,
+nav a:hover {
+  text-decoration: underline;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 1em;
+  font-size: 0.9em;
+}
+
+/* Foco visível para navegação por teclado */
+a:focus,
+button:focus,
+main:focus {
+  outline: 3px solid #ffcc00;
+  outline-offset: 2px;
+}
+
+/* Links externos com ícones visuais (opcional) */
+a[target="_blank"]::after {
+  content: " 🔗";
+  font-size: 0.8em;
+}
+
+/* Acessibilidade visual adicional */
+ul {
+  list-style-type: disc;
+  padding-left: 1.5em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+h1, h2 {
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
